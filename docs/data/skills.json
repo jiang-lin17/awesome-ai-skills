@@ -570,6 +570,23 @@
       "useCase": "喜欢在终端里干活、想用 Gemini 模型写代码"
     },
     {
+      "id": "tt-a1i_archify",
+      "category": "skills",
+      "name": "archify",
+      "owner": "tt-a1i",
+      "repo": "tt-a1i/archify",
+      "stars": 101639,
+      "emoji": "⚡",
+      "shortDesc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer:",
+      "descEn": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosi",
+      "features": [],
+      "install": "npx skills add tt-a1i/archify",
+      "usage": "安装后参考 https://github.com/tt-a1i/archify 的 README",
+      "compatible": [],
+      "repoUrl": "https://github.com/tt-a1i/archify",
+      "discoveredAt": "2026-11-30"
+    },
+    {
       "id": "agent-skills",
       "category": "skills",
       "name": "agent-skills",
