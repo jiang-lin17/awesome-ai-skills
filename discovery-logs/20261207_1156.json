@@ -1,0 +1,26 @@
+[
+  {
+    "repo": "rlaope/oh-my-hermes",
+    "stars": 6441,
+    "desc": "⚚ The agentic coding framework built for hermes agent",
+    "html_url": "https://github.com/rlaope/oh-my-hermes"
+  },
+  {
+    "repo": "atilaahmettaner/tradingmcp",
+    "stars": 5379,
+    "desc": "MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward",
+    "html_url": "https://github.com/atilaahmettaner/tradingmcp"
+  },
+  {
+    "repo": "EL4CTEO/blender-skills",
+    "stars": 5119,
+    "desc": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and C",
+    "html_url": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+    "repo": "alexgaoth/awesome-reverse-engineered",
+    "stars": 1778,
+    "desc": "Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps,",
+    "html_url": "https://github.com/alexgaoth/awesome-reverse-engineered"
+  }
+]

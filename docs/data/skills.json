@@ -2701,6 +2701,23 @@
       "discoveredAt": "2026-10-01"
     },
     {
+      "id": "rlaope_oh_my_hermes",
+      "category": "vertical",
+      "name": "oh-my-hermes",
+      "owner": "rlaope",
+      "repo": "rlaope/oh-my-hermes",
+      "stars": 6441,
+      "emoji": "🎯",
+      "shortDesc": "⚚ The agentic coding framework built for hermes agent",
+      "descEn": "⚚ The agentic coding framework built for hermes agent",
+      "features": [],
+      "install": "pip install oh-my-hermes",
+      "usage": "安装后参考 https://github.com/rlaope/oh-my-hermes 的 README",
+      "compatible": [],
+      "repoUrl": "https://github.com/rlaope/oh-my-hermes",
+      "discoveredAt": "2026-12-07"
+    },
+    {
       "id": "lavague-ai_lavague",
       "category": "vertical",
       "name": "LaVague",
@@ -2828,6 +2845,23 @@
       "useCase": "想让 AI 在「AI 质量保证 + 自动化红队」方面变强的时候用"
     },
     {
+      "id": "atilaahmettaner_tradingmcp",
+      "category": "vertical",
+      "name": "tradingmcp",
+      "owner": "atilaahmettaner",
+      "repo": "atilaahmettaner/tradingmcp",
+      "stars": 5379,
+      "emoji": "🎯",
+      "shortDesc": "MCP server for market analysis in AI assistants: quotes, options, smart-money an",
+      "descEn": "MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward backtests and news ",
+      "features": [],
+      "install": "pip install tradingmcp",
+      "usage": "安装后参考 https://github.com/atilaahmettaner/tradingmcp 的 README",
+      "compatible": [],
+      "repoUrl": "https://github.com/atilaahmettaner/tradingmcp",
+      "discoveredAt": "2026-12-07"
+    },
+    {
       "id": "nanbingxyz_5ire",
       "category": "vertical",
       "name": "5ire",
@@ -2877,6 +2911,23 @@
       "compatible": [],
       "repoUrl": "https://github.com/xingkongliang/skills-manager",
       "discoveredAt": "2026-10-01"
+    },
+    {
+      "id": "el4cteo_blender_skills",
+      "category": "skills",
+      "name": "blender-skills",
+      "owner": "EL4CTEO",
+      "repo": "EL4CTEO/blender-skills",
+      "stars": 5119,
+      "emoji": "⚡",
+      "shortDesc": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemin",
+      "descEn": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs",
+      "features": [],
+      "install": "pip install blender-skills",
+      "usage": "安装后参考 https://github.com/EL4CTEO/blender-skills 的 README",
+      "compatible": [],
+      "repoUrl": "https://github.com/EL4CTEO/blender-skills",
+      "discoveredAt": "2026-12-07"
     },
     {
       "id": "atilaahmettaner_tradingview_mcp",
@@ -4194,6 +4245,23 @@
       "compatible": [],
       "repoUrl": "https://github.com/VoltAgent/awesome-ai-agent-papers",
       "discoveredAt": "2026-10-01"
+    },
+    {
+      "id": "alexgaoth_awesome_reverse_engineered",
+      "category": "skills",
+      "name": "awesome-reverse-engineered",
+      "owner": "alexgaoth",
+      "repo": "alexgaoth/awesome-reverse-engineered",
+      "stars": 1778,
+      "emoji": "⚡",
+      "shortDesc": "Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engi",
+      "descEn": "Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, devices, prot",
+      "features": [],
+      "install": "pip install awesome-reverse-engineered",
+      "usage": "安装后参考 https://github.com/alexgaoth/awesome-reverse-engineered 的 README",
+      "compatible": [],
+      "repoUrl": "https://github.com/alexgaoth/awesome-reverse-engineered",
+      "discoveredAt": "2026-12-07"
     },
     {
       "id": "openosint_openosint",
