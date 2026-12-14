@@ -1426,6 +1426,23 @@
       "discoveredAt": "2026-10-01"
     },
     {
+      "id": "voltagent_claude_code_skills",
+      "category": "skills",
+      "name": "claude-code-skills",
+      "owner": "VoltAgent",
+      "repo": "VoltAgent/claude-code-skills",
+      "stars": 38092,
+      "emoji": "⚡",
+      "shortDesc": "Claude Code skills: a curated collection of 1000+ agent skills from official dev",
+      "descEn": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible wit",
+      "features": [],
+      "install": "git clone https://github.com/VoltAgent/claude-code-skills.git",
+      "usage": "安装后参考 https://github.com/VoltAgent/claude-code-skills 的 README",
+      "compatible": [],
+      "repoUrl": "https://github.com/VoltAgent/claude-code-skills",
+      "discoveredAt": "2026-12-14"
+    },
+    {
       "id": "voltagent_awesome_agent_skills",
       "category": "skills",
       "name": "awesome-agent-skills",
@@ -2296,6 +2313,23 @@
       "discoveredAt": "2026-10-01"
     },
     {
+      "id": "droidrun_mobilerun",
+      "category": "vertical",
+      "name": "mobilerun",
+      "owner": "droidrun",
+      "repo": "droidrun/mobilerun",
+      "stars": 10283,
+      "emoji": "🎯",
+      "shortDesc": "Open-source mobile automation framework for Android and iOS. Use Python, the CLI",
+      "descEn": "Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and em",
+      "features": [],
+      "install": "pip install mobilerun",
+      "usage": "安装后参考 https://github.com/droidrun/mobilerun 的 README",
+      "compatible": [],
+      "repoUrl": "https://github.com/droidrun/mobilerun",
+      "discoveredAt": "2026-12-14"
+    },
+    {
       "id": "agents365-ai_drawio_skill",
       "category": "skills",
       "name": "drawio-skill",
@@ -2650,6 +2684,23 @@
       "discoveredAt": "2026-10-01"
     },
     {
+      "id": "masscodeio_masscode",
+      "category": "vertical",
+      "name": "massCode",
+      "owner": "massCodeIO",
+      "repo": "massCodeIO/massCode",
+      "stars": 7130,
+      "emoji": "🎯",
+      "shortDesc": "Local-first Markdown developer workspace: code snippets, linked notes, HTTP/Grap",
+      "descEn": "Local-first Markdown developer workspace: code snippets, linked notes, HTTP/GraphQL/WS client, Excalidraw drawings, math",
+      "features": [],
+      "install": "npm install -g massCode",
+      "usage": "安装后参考 https://github.com/massCodeIO/massCode 的 README",
+      "compatible": [],
+      "repoUrl": "https://github.com/massCodeIO/massCode",
+      "discoveredAt": "2026-12-14"
+    },
+    {
       "id": "tech-leads-club_agent_skills",
       "category": "vertical",
       "name": "agent-skills",
@@ -2979,6 +3030,23 @@
       "compatible": [],
       "repoUrl": "https://github.com/aipotheosis-labs/aci",
       "discoveredAt": "2026-10-01"
+    },
+    {
+      "id": "kaijuengine_kaiju",
+      "category": "vertical",
+      "name": "kaiju",
+      "owner": "KaijuEngine",
+      "repo": "KaijuEngine/kaiju",
+      "stars": 4771,
+      "emoji": "🎯",
+      "shortDesc": "Open source 2D and 3D game engine built with Go and Vulkan. Visual tools for art",
+      "descEn": "Open source 2D and 3D game engine built with Go and Vulkan. Visual tools for artists, AI-assisted game development, buil",
+      "features": [],
+      "install": "git clone https://github.com/KaijuEngine/kaiju.git",
+      "usage": "安装后参考 https://github.com/KaijuEngine/kaiju 的 README",
+      "compatible": [],
+      "repoUrl": "https://github.com/KaijuEngine/kaiju",
+      "discoveredAt": "2026-12-14"
     },
     {
       "id": "walkinglabs_awesome_harness_engineering",

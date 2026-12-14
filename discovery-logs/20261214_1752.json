@@ -1,0 +1,26 @@
+[
+  {
+    "repo": "VoltAgent/claude-code-skills",
+    "stars": 38092,
+    "desc": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the commu",
+    "html_url": "https://github.com/VoltAgent/claude-code-skills"
+  },
+  {
+    "repo": "droidrun/mobilerun",
+    "stars": 10283,
+    "desc": "Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control ",
+    "html_url": "https://github.com/droidrun/mobilerun"
+  },
+  {
+    "repo": "massCodeIO/massCode",
+    "stars": 7130,
+    "desc": "Local-first Markdown developer workspace: code snippets, linked notes, HTTP/GraphQL/WS client, Excal",
+    "html_url": "https://github.com/massCodeIO/massCode"
+  },
+  {
+    "repo": "KaijuEngine/kaiju",
+    "stars": 4771,
+    "desc": "Open source 2D and 3D game engine built with Go and Vulkan. Visual tools for artists, AI-assisted ga",
+    "html_url": "https://github.com/KaijuEngine/kaiju"
+  }
+]
