@@ -83,6 +83,7 @@
 | 10 | [**langflow**](https://github.com/langflow-ai/langflow) | 157.4K | 🧊 LangChain 官方可视化构建器，拖拽搭建 RAG 和 Agent 流程。Visual builder for LangChain, drag-and-drop RAG & agents. | `pip install langflow && langflow run` |
 | 11 | [**agency-agents**](https://github.com/msitarzewski/agency-agents) | 177.1K | 🏢 一整个 AI "代理公司"！每个 Agent 是某个领域的专家（前端、社区运营…）。A complete AI agency — each agent a domain expert. | `git clone https://github.com/msitarzewski/agency-agents` |
 | 12 | [**langchain**](https://github.com/langchain-ai/langchain) | 151.0K | 🔗 Agent 工程标准框架，最大的 Agent 生态系统。The standard framework for building LLM-powered agents. | `pip install langchain` 或 `npm install langchain` |
+| [ReMynd](https://remyndai.com) | - | - | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 | - |
 
 ---
 
