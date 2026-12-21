@@ -2565,6 +2565,23 @@
       "discoveredAt": "2026-10-01"
     },
     {
+      "id": "agmmnn_awesome_blender",
+      "category": "learn",
+      "name": "awesome-blender",
+      "owner": "agmmnn",
+      "repo": "agmmnn/awesome-blender",
+      "stars": 8107,
+      "emoji": "📚",
+      "shortDesc": "🐵 A curated list of awesome Blender add-ons, 3D assets, tutorials, and AI/MCP to",
+      "descEn": "🐵 A curated list of awesome Blender add-ons, 3D assets, tutorials, and AI/MCP tools — with a web app & MCP server.",
+      "features": [],
+      "install": "npm install -g awesome-blender",
+      "usage": "安装后参考 https://github.com/agmmnn/awesome-blender 的 README",
+      "compatible": [],
+      "repoUrl": "https://github.com/agmmnn/awesome-blender",
+      "discoveredAt": "2026-12-21"
+    },
+    {
       "id": "deanpeters_product_manager_skills",
       "category": "vertical",
       "name": "Product-Manager-Skills",
@@ -4364,6 +4381,23 @@
       "compatible": [],
       "repoUrl": "https://github.com/isaacphi/mcp-language-server",
       "discoveredAt": "2026-10-01"
+    },
+    {
+      "id": "1276486_zero_x_bypass_jailbreak",
+      "category": "prompts",
+      "name": "ZERO-X-Bypass-Jailbreak",
+      "owner": "1276486",
+      "repo": "1276486/ZERO-X-Bypass-Jailbreak",
+      "stars": 1510,
+      "emoji": "🔍",
+      "shortDesc": "ZERO-X 破甲 — AI client jailbreak & prompt-injection tool for Codex / Claude / Cur",
+      "descEn": "ZERO-X 破甲 — AI client jailbreak & prompt-injection tool for Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / ",
+      "features": [],
+      "install": "git clone https://github.com/1276486/ZERO-X-Bypass-Jailbreak.git",
+      "usage": "安装后参考 https://github.com/1276486/ZERO-X-Bypass-Jailbreak 的 README",
+      "compatible": [],
+      "repoUrl": "https://github.com/1276486/ZERO-X-Bypass-Jailbreak",
+      "discoveredAt": "2026-12-21"
     },
     {
       "id": "dataojitori_nocturne_memory",
